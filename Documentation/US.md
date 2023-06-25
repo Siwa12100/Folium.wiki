@@ -2,7 +2,7 @@
 
 ---
 
-[Documentation](https://github.com/Siwa12100/Folium.wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium/wiki/Documentation) ◀️ /Home/Documentation
 
 
 ## Cas de Kevin Courevoix

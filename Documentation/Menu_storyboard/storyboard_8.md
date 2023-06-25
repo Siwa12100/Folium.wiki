@@ -1,6 +1,6 @@
 # Réglage de l’apparence de l’application
 
-[Menu Storyboard](https://github.com/Siwa12100/Folium.wiki/Documentation/Menu_storyboards) ◀️ /Home/Documentation/Menu_storyboards
+[Menu Storyboard](https://github.com/Siwa12100/Folium/wiki/Documentation/Menu_storyboards) ◀️ /Home/Documentation/Menu_storyboards
 
 ---
 
