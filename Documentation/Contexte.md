@@ -2,7 +2,7 @@
 
 ---
 
-[Documentation](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
 
 ---
 
@@ -109,7 +109,7 @@ Dans ces trois types de page, **des blocs seront ajoutables** de manière à **a
 
 📂 Ils permettront ainsi **d’insérer de nouveaux textes**, de **nouvelles images** ou bien les deux à la fois, de manière à ce que l’utilisateur n’ait qu’à r**emplir les blocs et qu’ils s’agencent automatiquement,** selon la volonté du concepteur de l’application.
 
-[Documentation](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
 
 
-[def]: https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/Contexte/1.png
+[def]: https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/Contexte/1.png

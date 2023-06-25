@@ -1,11 +1,11 @@
-[Home](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Home) ◀️ /Home
+[Home](https://github.com/Siwa12100/Folium.wiki//wiki/Home) ◀️ /Home
 
 ### Différentes catégories :
 
-* [Contexte](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/Contexte)
-* [Sketchs](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/Sketchs)
-* [Personnas](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/Personas)
-* [User stories](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/User_Stories)
-* [Menu storyboards](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/Menu_storyboards)
-* [Diagramme](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/Diagramme)
-* [US](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation/US)
+* [Contexte](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/Contexte)
+* [Sketchs](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/Sketchs)
+* [Personnas](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/Personas)
+* [User stories](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/User_Stories)
+* [Menu storyboards](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/Menu_storyboards)
+* [Diagramme](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/Diagramme)
+* [US](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation/US)

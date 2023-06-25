@@ -5,7 +5,7 @@
 # Page principale de l’application
 
 ---
-[Documentation](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
 
 ![page principale .jpeg](Documentation/Sketchs/page_principale_.jpeg)
 
@@ -138,4 +138,4 @@ Pour chaque bloc de texte rajouté, on retrouve un titre et un espace pour mettr
 
 Ce genre de page est parfaite pour présenter et détailler des projets techniques et nécessitant soit des explications poussées, soit de la documentation.
 
-[Documentation](https://codefirst.iut.uca.fr/git/baptiste.brunet/Folium_MAUI/wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
