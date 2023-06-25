@@ -2,7 +2,7 @@
 
 ---
 
-[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki/Documentation) ◀️ /Home/Documentation
 
 Le diagramme de cas d’utilisation représente les liens entre les différentes fonctionnalités de l’application. 
 
@@ -180,4 +180,4 @@ L’utilisateur peut également aller dans les paramètres et ainsi personnalise
 
 L'utilisateur a la possibilité de consulter un de ses réseaux via les boutons liés aux réseaux tels que : Twitter, Instagram, Facebook, LinkedIn ...
 
-[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki/Documentation) ◀️ /Home/Documentation

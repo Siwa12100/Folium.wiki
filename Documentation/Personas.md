@@ -2,7 +2,7 @@
 
 ---
 
-[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki/Documentation) ◀️ /Home/Documentation
 
 ### Nous avons ici trois profils types d’utilisateurs de l’application Folium :
 
@@ -20,4 +20,4 @@ Le troisième et dernier profil concerne un freelanceur s’appellant Antonie Pa
 
 Les trois personnes citées ci-dessus viennent de différentes villes et même pays. Et pourtant leur utilisation de l'application Folium est similaire.
 
-[Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation) ◀️ /Home/Documentation
+[Documentation](https://github.com/Siwa12100/Folium.wiki/Documentation) ◀️ /Home/Documentation

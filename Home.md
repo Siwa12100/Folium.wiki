@@ -14,6 +14,6 @@ Pour accéder au travail --> cloner en local et regarder le rendu en local
 
 ---
 
-* [Documentation](https://github.com/Siwa12100/Folium.wiki//wiki/Documentation)
+* [Documentation](https://github.com/Siwa12100/Folium.wiki/Documentation)
 
 
